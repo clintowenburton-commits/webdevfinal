@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carpet Cleaning Price Estimator</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #222;
+            margin: 0;
+            padding: 0;
+        }
+
+        .app-container {
+            max-width: 700px;
+            margin: 40px auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+        }
+
+        h1 {
+            text-align: center;
+            color: #0F8455;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px;
+            width: 100%;
+            background-color: #0F8455;
+            color: white;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0b6340;
+        }
+
+        #result {
+            margin-top: 25px;
+            padding: 15px;
+            background-color: #e8f5ee;
+            border-left: 5px solid #0F8455;
+            font-size: 18px;
+        }
+
+        .nav-links {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        .nav-links a {
+            margin: 10px;
+            color: #0F8455;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="app-container">
+        <h1>Carpet Cleaning Price Estimator</h1>
+
+        <p>
+            Use this simple calculator to estimate the cost of a carpet cleaning job.
+        </p>
+
+        <label for="rooms">Number of rooms:</label>
+        <input type="number" id="rooms" min="1" max="10" value="1">
+
+        <label for="stains">Number of major stains:</label>
+        <input type="number" id="stains" min="0" max="20" value="0">
+
+        <label for="pet">Pet odor treatment?</label>
+        <select id="pet">
+            <option value="0">No</option>
+            <option value="35">Yes</option>
+        </select>
+
+        <label for="upholstery">Upholstery cleaning:</label>
+        <select id="upholstery">
+            <option value="0">None</option>
+            <option value="50">Medium upholstery item</option>
+            <option value="75">Large upholstery item</option>
+            <option value="150">Two large upholstery items</option>
+        </select>
+
+        <button onclick="calculatePrice()">Calculate Estimate</button>
+
+        <div id="result">
+            Your estimate will appear here.
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="resume.html">Resume</a>
+            <a href="scratch.html">Scratch Page</a>
+        </div>
+    </div>
+
+    <script>
+        function calculatePrice() {
+            let rooms = Number(document.getElementById("rooms").value);
+            let stains = Number(document.getElementById("stains").value);
+            let pet = Number(document.getElementById("pet").value);
+            let upholstery = Number(document.getElementById("upholstery").value);
+
+            let roomPrice = 0;
+
+            if (rooms === 1) {
+                roomPrice = 75;
+            } else if (rooms === 2) {
+                roomPrice = 120;
+            } else if (rooms === 3) {
+                roomPrice = 150;
+            } else if (rooms === 4) {
+                roomPrice = 175;
+            } else if (rooms >= 5) {
+                roomPrice = 200 + ((rooms - 5) * 35);
+            }
+
+            let stainPrice = stains * 10;
+            let total = roomPrice + stainPrice + pet + upholstery;
+
+            document.getElementById("result").innerHTML =
+                "Estimated total: $" + total + "<br>" +
+                "Rooms: $" + roomPrice + "<br>" +
+                "Stains: $" + stainPrice + "<br>" +
+                "Pet treatment: $" + pet + "<br>" +
+                "Upholstery: $" + upholstery;
+        }
+    </script>
+
+</body>
+</html>

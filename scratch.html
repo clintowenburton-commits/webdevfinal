@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scratch Page</title>
+    <link rel="stylesheet" href="scratchstyles.css">
+</head>
+<body>
+
+    <div id="top" class="header-box">
+        <h1>Carpet Cleaning and Small Business</h1>
+        <p>This page was built from scratch using HTML and CSS.</p>
+
+        <p>
+            <a href="index.html">Home</a> |
+            <a href="resume.html">Resume</a> |
+            <a href="app.html">Web App</a> |
+            <a href="#tableau">Go to Tableau Graph</a>
+        </p>
+    </div>
+
+    <div class="content-box">
+        <h2>Why I Chose This Topic</h2>
+        <p>
+            I chose carpet cleaning and small business because I am interested in learning how websites,
+            data, and simple tools can support a real service business.
+        </p>
+
+        <h2>Business Topics I Am Learning</h2>
+        <ol>
+            <li>Customer Service
+                <ul>
+                    <li>Clear communication</li>
+                    <li>Simple scheduling</li>
+                    <li>Following through with customers</li>
+                </ul>
+            </li>
+            <li>Operations
+                <ul>
+                    <li>Pricing services</li>
+                    <li>Tracking expenses</li>
+                    <li>Estimating job costs</li>
+                </ul>
+            </li>
+            <li>Web Development
+                <ul>
+                    <li>HTML structure</li>
+                    <li>CSS styling</li>
+                    <li>Interactive pages</li>
+                </ul>
+            </li>
+        </ol>
+    </div>
+
+    <div class="image-box">
+    <h2>Before and After Cleaning Examples</h2>
+    <p>
+        These examples show how cleaning services can improve the appearance of vehicle interiors
+        and upholstery.
+    </p>
+
+    <h3>Vehicle Interior</h3>
+    <div class="photo-row">
+        <img src="car-before.png" alt="Car interior before cleaning">
+        <img src="car-after.png" alt="Car interior after cleaning">
+    </div>
+
+    <h3>Couch Upholstery</h3>
+    <div class="photo-row">
+        <img src="couch-before.png" alt="Couch before cleaning">
+        <img src="couch-after.png" alt="Couch after cleaning">
+    </div>
+</div>
+
+    <div class="video-box">
+        <h2>Embedded YouTube Video</h2>
+        <p>
+            This video is a basic HTML tutorial and connects to the web development part of this project.
+        </p>
+
+        <div class="video-container">
+            <iframe
+                src="https://www.youtube.com/embed/qz0aGYrrlhU"
+                title="HTML Tutorial for Beginners"
+                frameborder="0"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+
+    <div id="tableau" class="tableau-box">
+        <h2>Interactive Tableau Graph</h2>
+        <p>
+            This embedded Tableau dashboard is interactive and demonstrates how analytics can be included
+            inside a web page.
+        </p>
+
+        <div class="tableauPlaceholder" id="vizSuperstore" style="position: relative;">
+            <noscript>
+                <a href="#">
+                    <img alt="Superstore Dashboard"
+                    src="https://public.tableau.com/static/images/Su/SuperstoreDashboard_16709573699130/SuperstoreDashboard/1_rss.png"
+                    style="border: none;">
+                </a>
+            </noscript>
+
+            <object class="tableauViz" style="display:none;">
+                <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F">
+                <param name="embed_code_version" value="3">
+                <param name="site_root" value="">
+                <param name="name" value="SuperstoreDashboard_16709573699130/SuperstoreDashboard">
+                <param name="tabs" value="no">
+                <param name="toolbar" value="yes">
+                <param name="static_image" value="https://public.tableau.com/static/images/Su/SuperstoreDashboard_16709573699130/SuperstoreDashboard/1.png">
+                <param name="animate_transition" value="yes">
+                <param name="display_static_image" value="yes">
+                <param name="display_spinner" value="yes">
+                <param name="display_overlay" value="yes">
+                <param name="display_count" value="yes">
+                <param name="language" value="en-US">
+            </object>
+        </div>
+
+        <script type="text/javascript">
+            var divElement = document.getElementById("vizSuperstore");
+            var vizElement = divElement.getElementsByTagName("object")[0];
+
+            vizElement.style.width = "100%";
+            vizElement.style.height = "650px";
+
+            var scriptElement = document.createElement("script");
+            scriptElement.src = "https://public.tableau.com/javascripts/api/viz_v1.js";
+            vizElement.parentNode.insertBefore(scriptElement, vizElement);
+        </script>
+    </div>
+
+    <div class="footer-box">
+        <p>
+            <a href="#top">Back to Top</a>
+        </p>
+        <p>
+            <a href="index.html">Back to Professional Pages</a>
+        </p>
+    </div>
+
+</body>
+</html>
